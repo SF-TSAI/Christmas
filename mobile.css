@@ -1,0 +1,112 @@
+/* 手機與平板觸控裝置響應式最佳化樣式（同時支援 index.html 自動適配與 mobile.html） */
+
+#btn-toggle-hotspots.active {
+  background: #ffe194;
+  border-color: var(--xmas-red);
+}
+
+/* 「🔍 顯示可點擊位置」模式：無需 hover 即可看到所有互動熱區 */
+.hotspot-layer.show-hotspots .hotspot {
+  background: rgba(255, 224, 130, 0.22);
+  border: 2px dashed rgba(255, 196, 61, 0.92);
+}
+
+.hotspot-layer.show-hotspots .hotspot-badge {
+  opacity: 1;
+  transform: scale(0.92);
+  font-size: 10px;
+  top: -8px;
+  right: -4px;
+}
+
+@media (max-width: 640px), (pointer: coarse) {
+  .game-app {
+    max-width: 100%;
+    padding:
+      max(6px, env(safe-area-inset-top))
+      8px
+      max(8px, env(safe-area-inset-bottom));
+    gap: 6px;
+  }
+
+  /* 手機兩行式緊湊狀態列，避免按鈕擠出螢幕 */
+  .top-hud {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+    padding: 7px 10px;
+  }
+
+  .room-info {
+    justify-content: center;
+  }
+
+  .room-info h2 {
+    font-size: 14.5px;
+  }
+
+  .hud-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+  }
+
+  .hud-btn {
+    padding: 6px 9px;
+    font-size: 12.5px;
+    min-height: 32px;
+  }
+
+  .scene-stage {
+    border-radius: 16px;
+  }
+
+  .nav-btn {
+    padding: 8px 13px;
+    font-size: 13px;
+  }
+
+  .dialogue-box {
+    padding: 8px 10px;
+    min-height: 50px;
+  }
+
+  .dialogue-text {
+    font-size: 13.5px;
+  }
+
+  .inventory-bar {
+    padding: 6px 9px;
+    min-height: 48px;
+  }
+
+  .inv-item {
+    padding: 6px 11px;
+    font-size: 13px;
+  }
+
+  .modal {
+    padding: 12px;
+  }
+
+  .modal-card {
+    max-width: 100%;
+    border-radius: 20px;
+    padding: 18px 16px;
+  }
+
+  .key-btn {
+    padding: 14px 0;
+    font-size: 20px;
+  }
+
+  .map-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .map-node {
+    padding: 11px 10px;
+    font-size: 13.5px;
+  }
+}
